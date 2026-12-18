@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Runtime data and generated work
+data/
+workspace/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local/editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

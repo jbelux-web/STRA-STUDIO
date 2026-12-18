@@ -1,0 +1,10 @@
+ASTRA STUDIO V4.6 – KAGURA-7
+
+1. Extrage tot folderul într-o locație nouă, de exemplu E:\ASTRA_KAGURA7_V4_6.
+2. Verifică dacă Ollama rulează și modelul configurat există: qwen3.5:4b.
+3. Rulează Porneste_ASTRA_KAGURA7.bat.
+4. Interfața: http://127.0.0.1:8765
+5. Skill Manager scanează E:\skill ai.
+6. Character & Villain Manager afișează registrul JSON, inclusiv Lord Varkon și Yorgan.
+
+Nu șterge V4.5. Păstreaz-o ca rezervă.

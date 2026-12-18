@@ -1,0 +1,3 @@
+Retro late-1980s/1990s hand-drawn Japanese cel anime; clean ink outlines, hand-painted backgrounds, restrained cel shadows, warm cinematic lighting, expressive adult acting. Space-western military farce: 60% character comedy, 25% adventure/action, 15% sincere emotion. Avoid photorealism, 3D render look, chibi proportions, modern glossy anime, random costume changes, logos and faction insignia. All spoken dialogue and production prompts in English.
+
+New cast: Raven, Kiro, Brakka, Nami, Vex. Keep all characters in the same visual production style.
