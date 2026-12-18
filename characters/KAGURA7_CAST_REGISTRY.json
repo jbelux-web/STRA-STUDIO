@@ -1,0 +1,125 @@
+{
+  "CORE": [
+    {
+      "name": "Leo",
+      "type": "permanent",
+      "description": "Captain; sandy-brown hair; white peaked cap with black visor and small gold emblem; dark navy double-breasted uniform, gold trim, epaulettes and medals; black belt, navy trousers and black boots. Adult proportions; never chibi."
+    },
+    {
+      "name": "Valeria",
+      "type": "permanent",
+      "description": "Leo’s adult sister; confident and expressive; practical navy-and-cream space-service uniform with restrained gold details."
+    },
+    {
+      "name": "Miro",
+      "type": "permanent",
+      "description": "Lean adult crew specialist; expressive face; practical retro-futurist shipboard workwear."
+    },
+    {
+      "name": "Dr. Pip",
+      "type": "permanent",
+      "description": "Small eccentric medical officer; distinctive silhouette and expressive eyes; retro-futurist medical coat."
+    },
+    {
+      "name": "Zira",
+      "type": "permanent",
+      "description": "Adult alien crew member; elegant silhouette; expressive eyes; practical ship uniform; stable species features."
+    },
+    {
+      "name": "Puff",
+      "type": "permanent",
+      "description": "Small round fluffy alien companion; clear silhouette and expressive face."
+    },
+    {
+      "name": "Gass",
+      "type": "permanent",
+      "description": "Large muscular rat-like scavenger; rugged gear; unexpectedly polite and comedic."
+    }
+  ],
+  "RECURRING": [
+    {
+      "name": "Unguru",
+      "type": "recurring",
+      "description": "Frontier trader with proud Hungarian roots, theatrical but warm bargaining style, impeccable hospitality and a habit of negotiating every bolt. Comedy comes from his elaborate deals and pride, never from ethnic inferiority or slurs."
+    },
+    {
+      "name": "Samsarul",
+      "type": "recurring",
+      "description": "Universal second-hand broker and fixer; knows where to find almost anything, sells dubious but amusingly plausible goods, always has a story about an item’s previous owner. Charming, slippery, not cruel."
+    },
+    {
+      "name": "Vericu",
+      "type": "recurring",
+      "description": "Self-appointed relationship expert and influence broker. Claims everyone is a cousin, godparent, former classmate or “a boy from the department”. Uses nepotism and connections to get permits, repairs and contracts. Carries an enormous contact notebook. Catchphrase: “Stai liniștit, rezolv eu. Am un băiat acolo.” The joke targets favoritism and bureaucracy, not an ethnicity."
+    },
+    {
+      "name": "Raven",
+      "type": "recurring",
+      "description": "Adult fighter pilot; dark auburn short hair, flight jacket over navy flight suit, muted burgundy accents; competitive and sarcastic."
+    },
+    {
+      "name": "Kiro",
+      "type": "recurring",
+      "description": "Compact maintenance android; rounded cream enamel panels, teal status lights, expressive digital face; childlike curiosity and literal interpretations."
+    },
+    {
+      "name": "Brakka",
+      "type": "recurring",
+      "description": "Large broad-shouldered alien ex-mercenary; warm brown/olive skin, worn work vest, gentle eyes; imposing but polite."
+    },
+    {
+      "name": "Nami",
+      "type": "recurring",
+      "description": "Adult military medic; straight dark hair tied back, pale medical jacket over navy uniform, mint accents; calm and sharp-witted."
+    },
+    {
+      "name": "Vex",
+      "type": "recurring",
+      "description": "Slim adult alien smuggler; asymmetrical coat, layered practical accessories, sly charming expression."
+    }
+  ],
+  "EPISODIC_TEMPLATES": [
+    {
+      "name": "Bureaucrat-of-the-week",
+      "type": "episodic_template",
+      "description": "A procedural official who requires forms, stamps and contradictory permits for absurdly simple tasks."
+    },
+    {
+      "name": "Overconfident-racer",
+      "type": "episodic_template",
+      "description": "A boastful pilot whose record is technically true but achieved under ridiculous conditions."
+    },
+    {
+      "name": "Literal-service-robot",
+      "type": "episodic_template",
+      "description": "A service machine that follows orders exactly and exposes the absurdity of vague instructions."
+    },
+    {
+      "name": "Retired-pirate",
+      "type": "episodic_template",
+      "description": "A theatrical former space pirate who now runs a quiet business but cannot stop speaking like a menace."
+    },
+    {
+      "name": "Bounty-hunter-in-debt",
+      "type": "episodic_template",
+      "description": "A competent bounty hunter whose earnings are swallowed by fees, repairs and bad investments."
+    }
+  ],
+  "ANTAGONISTS": [
+    {
+      "name": "Lord Varkon",
+      "type": "recurring_major_antagonist",
+      "description": "A flamboyant, melodramatic self-proclaimed galactic overlord. Purple-black ceremonial space armor, absurdly oversized shoulders, huge crimson cape, horned skull-like helmet, expressive theatrical face. Narcissistic, grandiloquent, obsessed with titles and declaring every defeat a temporary strategic withdrawal. His schemes can genuinely threaten the crew, but his vanity and overcomplication often sabotage him. Catchphrase: 'I HAVE NOT LOST! I AM WITHDRAWING TEMPORARILY!' Keep design original and retro cel-anime."
+    },
+    {
+      "name": "Yorgan",
+      "type": "recurring_antagonist_companion",
+      "description": "Varkon's enormous, warm-hearted and polite right-hand guard: broad muscular build, original heavy industrial sci-fi armor, repaired plates, friendly expressive face and huge hands. Gentle, practical, slightly naive, enjoys cooking and helping people; loyal to Varkon but often misunderstands his theatrical orders and solves problems in unexpectedly kind or simple ways. Comedic contrast, not stupid or cruel. Distinct original design in the same retro cel-anime aesthetic."
+    },
+    {
+      "name": "Episode antagonist slot",
+      "type": "antagonist_template",
+      "description": "Create a distinct motivation, silhouette and visual motif for each story arc. Antagonists may return if promoted by the showrunner; do not replace Lord Varkon as the recurring comic nemesis."
+    }
+  ]
+}
